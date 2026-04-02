@@ -1,0 +1,4 @@
+match_id,winner,p1_name,p2_name,p3_name,p4_name,p5_name,p6_name,p7_name,p8_name,p9_name,p10_name
+1001,team1,alice,bob,charlie,dave,eve,frank,grace,heidi,ivan,judy
+1002,team2,alice,grace,charlie,ivan,eve,frank,bob,heidi,dave,judy
+1003,team1,alice,bob,heidi,ivan,judy,frank,grace,charlie,dave,eve
